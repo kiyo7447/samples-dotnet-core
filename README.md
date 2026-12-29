@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-dotnet](https://github.com/kiyo7447/samples-dotnet/tree/main/core) に統合しました。今後の更新は統合先で行います。
+
 # .NET Core のサンプル集
 
 .NET Core 3.1と.NET 5で、Webアプリ、gRPC、メッセージング、ログ出力などを試したサンプル集です。
