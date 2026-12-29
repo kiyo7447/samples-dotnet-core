@@ -1,23 +1,24 @@
----
+# .NET Core のサンプル集
 
+.NET Core 3.1と.NET 5で、Webアプリ、gRPC、メッセージング、ログ出力などを試したサンプル集です。
 
----
+## 構成
 
-<h2 id="hogehoge">hogehoge</h2>
-<ul>
-<li>あああ</li>
-</ul>
-<blockquote>
-<p>aaaaa<br>
-fdfd</p>
-</blockquote>
-<ul>
-<li>ううう<br>
-ああ</li>
-</ul>
-<blockquote>
-<p>Written with <a href="https://stackedit.io/">StackEdit</a>.</p>
-</blockquote>
-<p><img src="http://drive.google.com/uc?export=view&amp;id=1kgier8pALsK_UxcGUQu6usPwXraXUp7k" alt="enter image description here"></p>
+| フォルダ | 内容 |
+|---|---|
+| [`ASPNETCoreAction`](./ASPNETCoreAction) | ASP.NET Coreの基本 |
+| `CloudNative` | RabbitMQの送受信、Amazon S3 |
+| `DatabaseSample` | Entity Framework Coreによるデータベース操作 |
+| `GrpcSamples` | gRPCのサービスとクライアント |
+| `LogSamples` | NLog、Serilog、log4netによるログ出力 |
+| [`Microservices`](./Microservices) | マイクロサービス（`RetailService`） |
+| `MySQLWebApp` | MySQLを使うWebアプリ |
+| `WindowsServiceSample` | Windowsサービス |
 
-aaa
+## 環境
+
+- .NET Core 3.1 / .NET 5
+
+## 開き方
+
+`dotNetCore.sln` をVisual Studioで開きます。データベースなどの接続情報は、自分の環境に合わせて変更してください。
